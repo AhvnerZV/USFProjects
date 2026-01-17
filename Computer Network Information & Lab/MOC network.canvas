@@ -1,0 +1,124 @@
+{
+	"nodes":[
+		{"id":"e07978a471fa8513","type":"group","collapsed":false,"x":-1999,"y":-1237,"width":2493,"height":1418,"color":"6","label":"Resources "},
+		{"id":"16daba6c2314b875","type":"group","x":-1649,"y":-3640,"width":1770,"height":1253,"color":"1","label":"Class Information"},
+		{"id":"e7f176061b263364","type":"group","x":-519,"y":-5004,"width":1600,"height":1027,"color":"4","label":"Week 1 Introduction"},
+		{"id":"537ba415f0ec51f5","type":"group","x":1792,"y":-5020,"width":1418,"height":1069,"color":"4","label":"Week 2 Layers "},
+		{"id":"e57b5ae786ed43b4","type":"group","x":780,"y":-3440,"width":430,"height":933,"label":"MOC Review"},
+		{"id":"de58018b6fcfface","type":"file","file":"Computer Network Information & Lab/Resources/computer-networking-a-top-down-approach-8th-edition.pdf","x":-1706,"y":-1133,"width":888,"height":1256},
+		{"id":"f78ad8fc02f6e6f9","type":"file","file":"Computer Network Information & Lab/Resources/NotebookLM Mind Map.png","x":-780,"y":-1118,"width":1128,"height":1209},
+		{"id":"38d6b718a31eb26a","type":"file","file":"Computer Network Information & Lab/Week 1/Chapter_1_v8.0-RLR.pdf","x":-502,"y":-4934,"width":666,"height":444},
+		{"id":"478e8c1d7090ea80","type":"file","file":"Computer Network Information & Lab/Week 1/Whiteboard 2025-08-28.pdf","x":201,"y":-4924,"width":553,"height":705},
+		{"id":"b1135174e46ea146","type":"file","file":"Computer Network Information & Lab/Week 2/Chapter_2_v8.0-1.pdf","x":1815,"y":-4964,"width":895,"height":559},
+		{"id":"2e9179aa80997817","type":"file","file":"Computer Network Information & Lab/Computer Network Information & Lab Syllabus Info.md","x":-1256,"y":-3372,"width":1022,"height":620},
+		{
+			"id":"27b03bd161570d83",
+			"type":"text",
+			"text":"# Class Notes",
+			"styleAttributes":{},
+			"x":803,
+			"y":-3132,
+			"width":377,
+			"height":140,
+			"color":"4"
+		},
+		{
+			"id":"9ef3d6e0b60edc7b",
+			"type":"text",
+			"text":"# Class info",
+			"styleAttributes":{},
+			"x":803,
+			"y":-3359,
+			"width":373,
+			"height":140,
+			"color":"1"
+		},
+		{
+			"id":"59f96ab07c6d9d09",
+			"type":"text",
+			"text":"# What is Networking?",
+			"styleAttributes":{},
+			"x":-880,
+			"y":-5594,
+			"width":362,
+			"height":133,
+			"color":"2"
+		},
+		{"id":"200690f4cba15b63","type":"file","file":"Computer Network Information & Lab/Week 2/Whiteboard 2025-09-02.pdf","x":2738,"y":-4952,"width":400,"height":400},
+		{"id":"559b4d3cd5d7f8d2","type":"file","file":"Computer Network Information & Lab/Week 2/Whiteboard 2025-09-04.pdf","x":2746,"y":-4491,"width":400,"height":400},
+		{
+			"id":"457397a4fa66e5e4",
+			"type":"text",
+			"text":"# Class Resource",
+			"styleAttributes":{},
+			"x":803,
+			"y":-2895,
+			"width":386,
+			"height":140,
+			"color":"6"
+		},
+		{
+			"id":"65faeec39f35c98e",
+			"type":"text",
+			"text":"# Class Question/Connection ",
+			"styleAttributes":{},
+			"x":803,
+			"y":-2666,
+			"width":390,
+			"height":140,
+			"color":"2"
+		}
+	],
+	"edges":[
+		{
+			"id":"93a2bfe171452c05",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"16daba6c2314b875",
+			"fromSide":"bottom",
+			"toNode":"e07978a471fa8513",
+			"toSide":"top"
+		},
+		{
+			"id":"cdf6a51948c405a5",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"16daba6c2314b875",
+			"fromSide":"top",
+			"toNode":"59f96ab07c6d9d09",
+			"toSide":"bottom"
+		},
+		{
+			"id":"3224ec67796d797d",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"59f96ab07c6d9d09",
+			"fromSide":"bottom",
+			"toNode":"e7f176061b263364",
+			"toSide":"top"
+		},
+		{
+			"id":"b131c8fe4a9db890",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"59f96ab07c6d9d09",
+			"fromSide":"bottom",
+			"toNode":"537ba415f0ec51f5",
+			"toSide":"top"
+		},
+		{
+			"id":"8c4d87684fdda680",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"e7f176061b263364",
+			"fromSide":"right",
+			"toNode":"537ba415f0ec51f5",
+			"toSide":"left"
+		}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
